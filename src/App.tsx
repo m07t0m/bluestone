@@ -6,7 +6,7 @@ import ProductPage from "./pages/ProductPage";
 function App() {
   return (
     <>
-      <BrowserRouter>
+      <BrowserRouter basename="/bluestone">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/product/:id" element={<ProductPage />} />
